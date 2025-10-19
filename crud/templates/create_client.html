@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Crear Cliente</title>
+  </head>
+  <body>
+    <h1>Creacion de un cliente</h1>
+    <form method="POST">
+      {% csrf_token %} {{ form.as_p }}
+      <button type="submit">Crear cliente</button>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Actualizar Cliente</title>
+  </head>
+  <body>
+    <h1>Actualizacion de un cliente</h1>
+    <h2>{{ cliente.nombre }} {{ cliente.apellido }}</h2>
+    <h3>Campos a Actualizar</h3>
+    <form method="POST">
+      {% csrf_token %} {{ form.as_p }}
+      <button type="submit">Actualizar cliente</button>
+    </form>
+  </body>
+</html>

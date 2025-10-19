@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lista de Clientes</title>
+  </head>
+  <body>
+    <h1>Lista de Clientes</h1>
+    <ul>
+      {% for cliente in clientes %}
+      <li>
+        {{ cliente.nombre }} - {{ cliente.email }} | <a href="{% url 'eliminar-cliente' cliente.id %}">Eliminar</a>
+      </li>
+      {% empty %}
+      <li>No hay clientes registrados.</li>
+      {% endfor %}
+    </ul>
+
+    <p>
+      <a href="{% url 'crear-cliente' %}">Agregar nuevo cliente</a>
+    </p>
+  </body>
+</html>

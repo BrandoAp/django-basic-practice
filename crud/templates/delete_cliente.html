@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Actualizar Cliente</title>
+  </head>
+  <body>
+    <h1>Eliminacion de un cliente</h1>
+    <form method="POST">
+      {% csrf_token %}
+      <h3>Estas seguro que deseas eliminar el cliente:</h3>
+      <p>
+        {{ cliente.nombre }} {{ cliente.apellido }} con numero de telefono {{cliente.telefono }} <br />
+        y correo electronico: {{ cliente.email }}
+      </p>
+      <button type="submit">Confirmar</button>
+    </form>
+  </body>
+</html>
